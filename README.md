@@ -2,7 +2,7 @@
 
 An interface that turns sound into Chladni figures in real time. Part of Lara Ozansoy's Master's thesis project in Industrial Design at FHNW Academy of Art and Design, Basel.
 
-**Try it:** https://laraozansoy.github.io/lara-multimedia-playground/
+**Try it:** https://laraozansoy.github.io/lara-multimedia-playground-december-2026-demo/
 
 ## How it works
 
