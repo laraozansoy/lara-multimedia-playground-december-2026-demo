@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lara's Multimedia Playground · Phone</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0c10;transition:background .4s}
+body.light{background:#e9ecf1}
+#stage{position:fixed;inset:0;display:grid;place-items:center}
+#ph{width:393px;height:852px;padding:11px;border-radius:58px;background:#16181c;box-shadow:0 0 0 1.5px #34373d,0 0 0 5px #0e0f12,0 50px 140px rgba(0,0,0,.55);flex:none}
+body.light #ph{box-shadow:0 0 0 1.5px #c9ccd2,0 0 0 5px #f6f7f9,0 50px 120px rgba(40,50,70,.25)}
+#ph iframe{width:393px;height:852px;border:0;border-radius:47px;display:block;background:#04060b}
+#hint{position:fixed;left:0;right:0;bottom:14px;text-align:center;font:300 11px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.35);transition:opacity .6s}
+body.light #hint{color:rgba(10,18,32,.4)}
+</style>
+</head>
+<body>
+<div id="stage"><div id="ph"><iframe id="app" src="index.html" title="Lara's Multimedia Playground" allow="microphone; display-capture; autoplay; clipboard-write"></iframe></div></div>
+<div id="hint">Phone preview for recording · B switches the background</div>
+<script>
+/* the interface runs at real phone size (393 × 852) and is scaled to fit the window */
+const ph=document.getElementById('ph');
+function fit(){const s=Math.min(1.25,(innerHeight-60)/874,(innerWidth-40)/415);ph.style.transform='scale('+s+')';}
+addEventListener('resize',fit);fit();
+addEventListener('keydown',e=>{if(e.key==='b'||e.key==='B')document.body.classList.toggle('light');});
+setTimeout(()=>{document.getElementById('hint').style.opacity=0;},4000);
+</script>
+</body>
+</html>

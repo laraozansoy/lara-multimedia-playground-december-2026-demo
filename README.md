@@ -4,6 +4,8 @@ An interface that turns sound into Chladni figures in real time. Part of Lara Oz
 
 **Try it:** https://laraozansoy.github.io/lara-multimedia-playground-december-2026-demo/
 
+**Phone preview** (the phone layout in a phone frame, for recording on a computer): https://laraozansoy.github.io/lara-multimedia-playground-december-2026-demo/phone.html
+
 ## How it works
 
 1. Play a song, share a tab, connect to your streaming service or plug in an instrument.
